@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "motion/react";
-import DotField from "@/components/reactbits/dot-field";
 import ShinyText from "@/components/reactbits/shiny-text";
 import TiltedCard from "@/components/reactbits/tilted-card";
 import SpecularButton from "@/components/reactbits/specular-button";
@@ -12,27 +11,21 @@ export default function Hero() {
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      <DotField
-        dotColor="rgba(99, 102, 241, 0.08)"
-        dotSize={1.8}
-        spacing={45}
-      />
-
       <div className="relative z-10 container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
         <div className="flex-1 text-center lg:text-left">
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
+            transition={{ duration: 1, ease: "easeOut" }}
             className="text-indigo-400 font-mono text-sm tracking-widest mb-4"
           >
             HELLO, I&apos;M
           </motion.p>
 
           <motion.h1
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 35 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
             className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4"
           >
             <ShinyText
@@ -45,7 +38,7 @@ export default function Hero() {
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             className="text-lg sm:text-xl text-zinc-400 mb-8 max-w-2xl mx-auto lg:mx-0"
           >
             3rd Year CSE Student @ University &bull; Specializing in Full-Stack
@@ -55,7 +48,7 @@ export default function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.5 }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.6 }}
             className="flex flex-wrap gap-4 justify-center lg:justify-start"
           >
             <SpecularButton
@@ -107,7 +100,7 @@ export default function Hero() {
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
           className="flex-shrink-0"
         >
           <TiltedCard
