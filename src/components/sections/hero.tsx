@@ -46,10 +46,10 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="text-lg sm:text-xl text-zinc-400 mb-8 max-w-xl mx-auto lg:mx-0"
+            className="text-lg sm:text-xl text-zinc-400 mb-8 max-w-2xl mx-auto lg:mx-0"
           >
-            Debugger by day, coder by night. 3rd year CSE student crafting
-            elegant solutions.
+            3rd Year CSE Student @ University &bull; Specializing in Full-Stack
+            Development (React/Next.js), C++, Python, and Systems Programming.
           </motion.p>
 
           <motion.div
@@ -70,30 +70,37 @@ export default function Hero() {
               followMouse={true}
               autoAnimate={true}
               className="min-w-[160px]"
-            >
-              Download CV
-            </SpecularButton>
-
-            <SpecularButton
-              size="lg"
-              radius={14}
-              tint="#ffffff"
-              tintOpacity={0.05}
-              textColor="#a1a1aa"
-              lineColor="#a1a1aa"
-              baseColor="#27272a"
-              intensity={0.8}
-              followMouse={true}
-              autoAnimate={false}
-              className="min-w-[160px]"
               onClick={() =>
                 document
-                  .getElementById("contact")
+                  .getElementById("projects")
                   ?.scrollIntoView({ behavior: "smooth" })
               }
             >
-              Get in Touch
+              View Projects
             </SpecularButton>
+
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block"
+            >
+              <SpecularButton
+                size="lg"
+                radius={14}
+                tint="#ffffff"
+                tintOpacity={0.05}
+                textColor="#a1a1aa"
+                lineColor="#a1a1aa"
+                baseColor="#27272a"
+                intensity={0.8}
+                followMouse={true}
+                autoAnimate={false}
+                className="min-w-[190px]"
+              >
+                Download Resume
+              </SpecularButton>
+            </a>
           </motion.div>
         </div>
 
@@ -104,7 +111,7 @@ export default function Hero() {
           className="flex-shrink-0"
         >
           <TiltedCard
-            imageSrc="/placeholder-avatar.jpg"
+            imageSrc="/sanjay-avatar.png"
             altText="M.Sanjay"
             captionText="M.Sanjay"
             containerHeight="350px"

@@ -7,22 +7,32 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "M.Sanjay | Portfolio",
+  title: "M.Sanjay | Computer Science & Engineering Portfolio",
   description:
-    "Debugger by day, coder by night. 3rd year CSE student crafting elegant solutions.",
+    "3rd Year CSE Undergrad specializing in Full-Stack Web Development, Systems, and C++/Python engineering.",
   openGraph: {
-    title: "M.Sanjay | Portfolio",
+    title: "M.Sanjay | Computer Science & Engineering Portfolio",
     description:
-      "Debugger by day, coder by night. 3rd year CSE student crafting elegant solutions.",
+      "3rd Year CSE Undergrad specializing in Full-Stack Web Development, Systems, and C++/Python engineering.",
+    url: "https://sanjay-portfolio-ruby.vercel.app",
+    siteName: "M.Sanjay Portfolio",
     type: "website",
     locale: "en_US",
-    siteName: "M.Sanjay Portfolio",
+    images: [
+      {
+        url: "https://sanjay-portfolio-ruby.vercel.app/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "M.Sanjay Portfolio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "M.Sanjay | Portfolio",
+    title: "M.Sanjay | Computer Science & Engineering Portfolio",
     description:
-      "Debugger by day, coder by night. 3rd year CSE student crafting elegant solutions.",
+      "3rd Year CSE Undergrad specializing in Full-Stack Web Development, Systems, and C++/Python engineering.",
+    images: ["https://sanjay-portfolio-ruby.vercel.app/og-image.png"],
   },
 };
 
