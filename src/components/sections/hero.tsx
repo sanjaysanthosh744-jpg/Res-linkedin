@@ -2,21 +2,21 @@
 
 import { motion } from "motion/react";
 import ShinyText from "@/components/reactbits/shiny-text";
-import TiltedCard from "@/components/reactbits/tilted-card";
 import SpecularButton from "@/components/reactbits/specular-button";
+import HeroTerminal from "@/components/ui/HeroTerminal";
 
 export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden py-20"
     >
       <div className="relative z-10 container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-        <div className="flex-1 text-center lg:text-left">
+        <div className="flex-1 text-center lg:text-left max-w-xl">
           <motion.p
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: "easeOut" }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-indigo-400 font-mono text-sm tracking-widest mb-4"
           >
             HELLO, I&apos;M
@@ -25,8 +25,8 @@ export default function Hero() {
           <motion.h1
             initial={{ opacity: 0, y: 35 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
-            className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4"
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+            className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 leading-tight"
           >
             <ShinyText
               text="M.Sanjay"
@@ -39,10 +39,10 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
-            className="text-lg sm:text-xl text-zinc-400 mb-8 max-w-2xl mx-auto lg:mx-0"
+            className="text-base sm:text-lg text-zinc-400 mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed"
           >
-            3rd Year CSE Student @ University &bull; Specializing in Full-Stack
-            Development (React/Next.js), C++, Python, and Systems Programming.
+            3rd Year CSE Student &bull; Full-Stack Development (React/Next.js),
+            C++, Python, and Systems Programming.
           </motion.p>
 
           <motion.div
@@ -98,22 +98,12 @@ export default function Hero() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
+          initial={{ opacity: 0, scale: 0.95, y: 20 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut", delay: 0.5 }}
           className="flex-shrink-0"
         >
-          <TiltedCard
-            imageSrc="/sanjay-avatar.png"
-            altText="M.Sanjay"
-            captionText="M.Sanjay"
-            containerHeight="350px"
-            containerWidth="300px"
-            imageHeight="350px"
-            imageWidth="300px"
-            scaleOnHover={1.05}
-            rotateAmplitude={12}
-          />
+          <HeroTerminal />
         </motion.div>
       </div>
     </section>
